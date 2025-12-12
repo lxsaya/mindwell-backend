@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/v1_0/create_schema.sql
+  - include:
+      file: db/changelog/v1_0/create_tables.sql
+  - include:
+      file: db/changelog/v1_0/insert_data.sql
+  - include:
+      file: db/changelog/v1_0/insert_data_entries.sql
+

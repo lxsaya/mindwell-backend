@@ -1,0 +1,15 @@
+package com.example.core.exception;
+
+import com.example.auth.security.exception.common.DefaultException;
+import com.example.auth.security.exception.common.ErrorCode;
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.ResponseStatus;
+
+import java.util.UUID;
+
+@ResponseStatus(HttpStatus.NOT_FOUND)
+public class EntryNotFoundException extends DefaultException {
+    public EntryNotFoundException(UUID entryId) {
+        super(ErrorCode.ENTRY_NOT_FOUND, entryId);
+    }
+}

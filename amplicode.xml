@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AmplicodePersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="core" name="Default">
+        <packages>
+          <package value="com.example.auth.security.entity" />
+          <package value="com.example.core.entity" />
+        </packages>
+      </persistence-unit>
+      <persistence-unit moduleName="auth" name="Default">
+        <packages>
+          <package value="com.example.auth.security.config" />
+        </packages>
+      </persistence-unit>
+    </persistence-units>
+  </component>
+</project>
